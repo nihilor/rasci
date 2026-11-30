@@ -64,7 +64,7 @@ const RASCI_CHARS = new Set(["R", "A", "S", "C", "I"])
  */
 function tokenize(source) {
   const tokens = []
-  const lines  = source.split("\n")
+  const lines  = source.split(/\r?\n/)
   let lineNo   = 0
 
   for (const raw of lines) {

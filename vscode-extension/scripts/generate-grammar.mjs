@@ -67,7 +67,7 @@ function parseTokenMap(source) {
   const defs    = []
   let   current = null
 
-  for (const rawLine of source.split("\n")) {
+  for (const rawLine of source.split(/\r?\n/)) {
     const line = rawLine.trim()
 
     // skip comments and blank lines

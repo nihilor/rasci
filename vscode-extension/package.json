@@ -2,7 +2,7 @@
   "name": "rasci-language",
   "displayName": "RASCI DSL",
   "description": "Syntax highlighting and live preview for .rasci files and rasci code blocks in Markdown",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "publisher": "nihilor",
   "engines": {
     "vscode": "^1.75.0"
@@ -28,7 +28,9 @@
   ],
   "contributes": {
     "markdown.markdownItPlugins": true,
-    "markdown.previewStyles": ["./media/rasci-preview.css"],
+    "markdown.previewStyles": [
+      "./media/rasci-preview.css"
+    ],
     "languages": [
       {
         "id": "rasci",
